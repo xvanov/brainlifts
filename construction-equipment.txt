@@ -1,0 +1,33 @@
+Purpose
+Automate haevy earthmoving equipment used in construction. e.g. excavators, bulldozers, backhoes, dumpers, wheel loaders etc.
+
+Experts
+Expert 1
+	Who: Advanced Intelligent Machines
+	Focus: E
+	Why Follow: 
+	Where: https://aim.vision/
+Expert 2
+	Who: Built Robotics
+	Focus: topics they are expert in
+	Why Follow:
+	Where: https://www.builtrobotics.com/
+
+Spiky POVs
+Truths
+	Spiky POV Truth 1:
+	Spiky POV Truth 2:
+	Spiky POV Truth 3:
+Myths
+	Spiky POV Myth 1:
+	Spiky POV Myth 2:
+	Spiky POV Myth 3:
+
+Knowledge Tree/Categories
+Category 1: [will be filled in depending on what your first category is]
+	Summary: [fill in summary of category]
+	Sources
+		Source 1:
+		Summary: 
+		Link:
+		Insights (optional):

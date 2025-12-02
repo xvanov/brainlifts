@@ -1,0 +1,27 @@
+Purpose
+
+Experts
+Expert 1
+	Who:
+	Focus:
+	Why Follow: 
+	Where: 
+
+Spiky POVs
+Truths
+	Spiky POV Truth 1:
+	Spiky POV Truth 2:
+	Spiky POV Truth 3:
+Myths
+	Spiky POV Myth 1:
+	Spiky POV Myth 2:
+	Spiky POV Myth 3:
+
+Knowledge Tree/Categories
+Category 1:
+	Summary:
+	Sources
+		Source 1:
+		Summary: 
+		Link:
+		Insights:
